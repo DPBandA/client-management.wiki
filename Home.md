@@ -1,1 +1,1 @@
-Welcome to the client-management wiki!
+Welcome to the Client Management (CM) wiki!
